@@ -46,6 +46,6 @@ TODO
 
 ### Why can't we use update method with mongoDB query language?
 This is a limitation in Mongoose-`model.update` doesn't trigger validation or middleware. Typically you don't really want any single client to be able to perform updates directly in the DB on multiple documents. That is why Moonridge has it's own 'update' method, which modifies always just single document in memory and then calls save on it. That way Mongoose validation/middleware works as expected. 
-If you want to perform update queries utilizing Mongo query language on the DB, Moonridge is not a tool to achieve that.
+If you want to perform update queries utilizing Mongo query language on the DB, bypass moonridge with your custom API endpoint.
 
 Most operations(assign/set) are easily done with model.update, in case you are working with sets of values, you might find `model.addToSet` and `model.removeFromSet` very useful. By using them, you can minimize the amount of data client has to send in order to add one item to an array of items. For example when editing tags for some entity.
