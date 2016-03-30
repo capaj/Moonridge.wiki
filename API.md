@@ -37,6 +37,8 @@ Shares the same signature as express.js listen method, because it passes argumen
 @param {Function} [Callback]
 @returns {{rpcNsp: (Emitter), io: {Object}, server: http.Server}}
 ```
+### models
+is a hashobject with references to all defined models. Indexed by the model name.
 ### mongoose
 is a [mongoose](http://mongoosejs.com/docs/api.html) instance for your needs like
 
