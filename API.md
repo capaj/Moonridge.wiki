@@ -16,7 +16,7 @@ instance which allows to register models and bootstrap itself
 @param {Object} opts
 @returns {MRModel}
 ```
-
+user model is special compared to all other models in that it doesn't have an owner. This method should only be called once at runtime.
 #### model()
 ```
 @param {String} name
@@ -28,7 +28,7 @@ instance which allows to register models and bootstrap itself
 @param {queryMiddleware} [opts.queryMiddleware] an array of middleware functions which you can utilize to manipulate the query every time before moonridge runs any for this model
 @returns {MRModel}
 ```
-
+every model has an owner field. This contains an `_id` of an owner.
 ### bootstrap()
 ```
 Shares the same signature as express.js listen method, because it passes arguments to it
